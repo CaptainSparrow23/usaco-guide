@@ -41,8 +41,7 @@ int main() {
     constraints.emplace_back(x, y);
   }
   do {
-    bool pass{check()};
-    if (pass) {
+    if (check()) {
       for (string cow : cows) {
         cout << cow << '\n';
       }
